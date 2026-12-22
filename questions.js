@@ -182,8 +182,9 @@ a·x + b , x &gt; 0
     exam: "Vize Sınav Örneği 3",
     no: 8,
     question: `<p>y<sup>2</sup> − 2x − 4·x·y − 1 = 0 eğrisine (−2, 1) noktasında çizilen teğetin denklemini bulunuz. (dy/dx = −F<sub>x</sub>/F<sub>y</sub> kuralını kullanmayınız.)</p>`,
-    solution: `<p>2y y' − 2 − 4y − 4x y' = 0 ⇒ y' = (1+2y)/(y−2x).</p>
-      <p>Noktada eğim 3/5. Teğet: y − 1 = (3/5)(x+2).</p>`
+    solution: `<p>(−2, 1) noktasını denklemde yerine koyunca 1<sup>2</sup> − 2(−2) − 4(−2)(1) − 1 = 12 ≠ 0 çıkar.</p>
+      <p>Nokta eğrinin üzerinde değildir. Bu yüzden bu noktada eğriye çizilen bir teğet doğru yoktur.</p>
+      <p>Kapalı türev y' = (1+2y)/(y−2x) verir. Noktayı bu formüle yazmak 3/5 eğimini üretir; nokta eğri üzerinde olmadığı için bu hesap teğet denklemi vermez.</p>`
   },
 
   {
@@ -299,7 +300,8 @@ a·x + b , x &gt; 0
     exam: "Vize Sınav Örneği 5",
     no: 6,
     question: `<p>f(x) = (x<sup>3</sup> − 8)/(x<sup>2</sup> − 4) fonksiyonunu her x değerinde sürekli kılacak biçimde f(2) değerini tanımlayınız.</p>`,
-    solution: `<p>x ≠ 2 iken ifade (x<sup>2</sup>+2x+4)/(x+2) olur. x→2 limiti 3’tür. f(2) = 3.</p>`
+    solution: `<p>x ≠ ±2 iken ifade (x<sup>2</sup>+2x+4)/(x+2) olur. x→2 limiti 3’tür. Deliği kapatan değer f(2) = 3’tür.</p>
+      <p>x = −2’de pay −16, payda 0’dır. Bu noktadaki süreksizlik f(2) seçimiyle kalkmaz; fonksiyon her reel x’te sürekli yapılamaz.</p>`
   },
   {
     exam: "Vize Sınav Örneği 5",
@@ -429,8 +431,8 @@ x , x ≤ 0 }</div>
     question: `<p>Şu koşulları sağlayan bir fonksiyon örneğinin grafiğini çiziniz:</p>
       <p>lim (x→−∞) f(x) = −∞, lim (x→0) f(x) = 0, f(0) = 1,</p>
       <p>lim (x→2−) f(x) = ∞, lim (x→2+) f(x) = 2, lim (x→∞) f(x) = 2.</p>`,
-    solution: `<p>Bir örnek: x &lt; 0 için f(x) = x; f(0) = 1; 0 &lt; x &lt; 2 için f(x) = 1/(2−x); x &gt; 2 için f(x) = 2.</p>
-      <p>x = 0’da değer limitten farklıdır. x = 2’ye soldan dikey kaçış, sağdan y = 2 vardır.</p>`
+    solution: `<p>Bir örnek: x &lt; 0 için f(x) = x; f(0) = 1; 0 &lt; x &lt; 2 için f(x) = x/(2−x); x &gt; 2 için f(x) = 2.</p>
+      <p>x→0− ve x→0+ iken f(x)→0, ama f(0) = 1. x = 2’ye soldan x/(2−x)→+∞, sağdan f(x) = 2. x→−∞ iken f(x)→−∞, x→∞ iken f(x)→2.</p>`
   },
   {
     exam: "Vize Sınav Örneği 7",
