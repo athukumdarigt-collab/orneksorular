@@ -482,53 +482,6 @@ x , x ≤ 0 }</div>
     question: `<p>y = x<sup>e<sup>x</sup></sup> olmak üzere dy/dx nedir? (x &gt; 0)</p>`,
     solution: `<p>ln y = e<sup>x</sup> ln x. y' = x<sup>e<sup>x</sup></sup> · e<sup>x</sup> (ln x + 1/x).</p>`
   },
-  {
-    exam: "Final Sınav Örneği 1",
-    no: 2,
-    question: `<p>lim (x→1) (1/ln x) · ∫<sub>1</sub><sup>x</sup> e<sup>sin(π t/2)</sup> dt limitinin değerini bulunuz.</p>`,
-    solution: `<p>0/0 belirsizliği. L'Hospital ve analiz teoremi ile limit</p>
-      <p>x · e<sup>sin(π x/2)</sup> → e olur.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 1",
-    no: 3,
-    question: `<p>y = (e<sup>x</sup> + e<sup>−x</sup>)/2 eğrisinin x = 0 ile x = 1 arasında kalan yay uzunluğunu bulunuz.</p>`,
-    solution: `<p>y' = (e<sup>x</sup> − e<sup>−x</sup>)/2 ve 1+(y')<sup>2</sup> = y<sup>2</sup>. Yay uzunluğu ∫<sub>0</sub><sup>1</sup> y dx = (e − 1/e)/2.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 1",
-    no: 4,
-    question: `<p>Aşağıdaki integrallerin sonuçlarını bulunuz.</p>
-      <p>a) ∫ (5x<sup>3</sup> − 3x<sup>2</sup> + 7x − 3)/((x<sup>2</sup> + 1)<sup>2</sup>) dx</p>
-      <p>b) ∫ ((1 − x<sup>2</sup>)<sup>3/2</sup>)/x<sup>6</sup> dx</p>
-      <p>c) ∫ e<sup>2x</sup>/(e<sup>x</sup> + 3) dx</p>`,
-    solution: `<p>a) (5x−3)/(x<sup>2</sup>+1) + 2x/(x<sup>2</sup>+1)<sup>2</sup> ayrışımıyla</p>
-      <p>(5/2) ln(x<sup>2</sup>+1) − 3 arctan x − 1/(x<sup>2</sup>+1) + C.</p>
-      <p>b) x = 1/u dönüşümüyle, x &gt; 0 için −(1−x<sup>2</sup>)<sup>5/2</sup>/(5x<sup>5</sup>) + C.</p>
-      <p>c) u = e<sup>x</sup> ile e<sup>x</sup> − 3 ln(e<sup>x</sup> + 3) + C.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 1",
-    no: 5,
-    question: `<p>x = y<sup>2</sup> eğrisi, y = −x + 2 doğrusu ve x ekseni arasında 1. bölgede kalan alanı</p>
-      <p>a) x eksenine göre veren integrali yazınız.</p>
-      <p>b) y eksenine göre veren integrali yazınız.</p>
-      <p>c) Alanı hesaplayınız.</p>`,
-    solution: `<p>Kesişim noktası (1, 1), doğru x eksenini (2, 0)’da keser.</p>
-      <p>a) ∫<sub>0</sub><sup>1</sup> √x dx + ∫<sub>1</sub><sup>2</sup> (2−x) dx.</p>
-      <p>b) ∫<sub>0</sub><sup>1</sup> (2 − y − y<sup>2</sup>) dy.</p>
-      <p>c) Alan 7/6.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 1",
-    no: 6,
-    question: `<p>Aynı bölgenin</p>
-      <p>a) x ekseni etrafında,</p>
-      <p>b) y ekseni etrafında</p>
-      <p>döndürülmesiyle oluşan hacimleri bulunuz.</p>`,
-    solution: `<p>a) π∫<sub>0</sub><sup>1</sup> x dx + π∫<sub>1</sub><sup>2</sup> (2−x)<sup>2</sup> dx = 5π/6.</p>
-      <p>b) y boyunca disk yöntemi: π∫<sub>0</sub><sup>1</sup> [(2−y)<sup>2</sup> − y<sup>4</sup>] dy = 32π/15.</p>`
-  },
 
   {
     exam: "Final Sınav Örneği 2",
@@ -553,35 +506,13 @@ x , x ≤ 0 }</div>
     solution: `<p>Ortalama Değer Teoremi ile f(5) − f(2) = 3 f'(c), c ∈ (2, 5).</p>
       <p>1 ≤ f'(c) ≤ 4 olduğundan 3 ≤ f(5) − f(2) ≤ 12.</p>`
   },
-  {
-    exam: "Final Sınav Örneği 2",
-    no: 4,
-    question: `<p>Aşağıdaki integrallerin sonuçlarını bulunuz.</p>
-      <p>a) ∫ x·sin(x<sup>2</sup>)·cos(x<sup>2</sup>) dx</p>
-      <p>b) ∫ √(sin x / (cos x)<sup>5</sup>) dx</p>`,
-    solution: `<p>a) u = x<sup>2</sup> ile (1/4) sin<sup>2</sup>(x<sup>2</sup>) + C.</p>
-      <p>b) İfade √(tan x) · sec<sup>2</sup> x biçimine gelir. Sonuç (2/3) (tan x)<sup>3/2</sup> + C, tanım aralığında.</p>`
-  },
 
-  {
-    exam: "Final Sınav Örneği 3",
-    no: 1,
-    question: `<p>Aşağıdaki genelleştirilmiş integrallerin sonuçlarını bulunuz ve yakınsaklık durumunu belirtiniz.</p>
-      <p>a) ∫<sub>−∞</sub><sup>−1</sup> (e<sup>1/x</sup> / x<sup>2</sup>) dx</p>
-      <p>b) ∫<sub>0</sub><sup>4</sup> x/(x<sup>2</sup> − 9) dx</p>
-      <p>c) ∫<sub>−∞</sub><sup>∞</sup> 6x<sup>3</sup>/(x<sup>4</sup> + 1)<sup>2</sup> dx</p>`,
-    solution: `<p>a) u = 1/x ile sonuç 1 − 1/e. Yakınsak.</p>
-      <p>b) x = 3 noktası aralığın içindedir ve ∫ x/(x<sup>2</sup>−9) dx = (1/2) ln|x<sup>2</sup>−9| burada ıraksar. İntegral ıraksaktır.</p>
-      <p>c) Ters türev −3/(2(x<sup>4</sup>+1)). Uç limitleri 0’dır. Yakınsak ve sonuç 0.</p>`
-  },
   {
     exam: "Final Sınav Örneği 3",
     no: 2,
     question: `<p>L'Hospital Kuralını kullanarak bulunuz.</p>
-      <p>a) lim (x→0+) (e<sup>x</sup> + x)<sup>1/x</sup></p>
-      <p>b) lim (x→0) (∫<sub>0</sub><sup>sin 2x</sup> cos(5t) dt) / sin x</p>`,
-    solution: `<p>a) ln y = ln(e<sup>x</sup>+x)/x → 2. Limit e<sup>2</sup>.</p>
-      <p>b) L'Hospital ve analiz teoremi: 2 cos(5 sin 2x) cos(2x) / cos x → 2.</p>`
+      <p>lim (x→0+) (e<sup>x</sup> + x)<sup>1/x</sup></p>`,
+    solution: `<p>ln y = ln(e<sup>x</sup>+x)/x → 2. Limit e<sup>2</sup>.</p>`
   },
   {
     exam: "Final Sınav Örneği 3",
@@ -603,33 +534,5 @@ x , x ≤ 0 }</div>
     no: 1,
     question: `<p>Kutupsal r<sup>2</sup>·cos(2θ) = 1 eğrisinin kartezyen eşitliğini ve şeklin adını bulunuz.</p>`,
     solution: `<p>cos(2θ) = (x<sup>2</sup> − y<sup>2</sup>)/r<sup>2</sup> olduğundan eşitlik x<sup>2</sup> − y<sup>2</sup> = 1 olur. Şekil hiperboldür.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 4",
-    no: 2,
-    question: `<p>∫<sub>0</sub><sup>1</sup> f(x) dx = lim (n→∞) Σ<sub>i=1</sub><sup>n</sup> (6/n) · e<sup>i/n</sup> eşitliğini sağlayan f(x) fonksiyonunu bulunuz.</p>`,
-    solution: `<p>Toplam, [0, 1] üzerinde Δx = 1/n ve x<sub>i</sub> = i/n için 6 e<sup>x</sup> fonksiyonunun Riemann toplamıdır. f(x) = 6e<sup>x</sup>.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 4",
-    no: 3,
-    question: `<p>a) f sürekli ve çift, ∫<sub>−1</sub><sup>3</sup> f(x) dx = 40 ve ∫<sub>1</sub><sup>3</sup> f(x) dx = 16 ise ∫<sub>0</sub><sup>1</sup> f(x) dx kaçtır?</p>
-      <p>b) f sürekli ve lim (x→4) (∫<sub>4</sub><sup>x</sup> f(t) dt)/(x<sup>2</sup> − 16) = 5 ise f(4) kaçtır?</p>`,
-    solution: `<p>a) Çift fonksiyon için ∫<sub>−1</sub><sup>1</sup> f = 2∫<sub>0</sub><sup>1</sup> f. Böylece 2∫<sub>0</sub><sup>1</sup> f + 16 = 40 ve integral 12’dir.</p>
-      <p>b) L'Hospital ile f(x)/(2x) → f(4)/8 = 5. f(4) = 40.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 4",
-    no: 4,
-    question: `<p>y = −x<sup>2</sup> + 2x ile y = x arasında kalan bölge x = −2 doğrusu etrafında döndürülüyor. Hacmi bulunuz.</p>`,
-    solution: `<p>Kesişimler x = 0 ve x = 1. Kabuk yöntemi:</p>
-      <p>V = 2π ∫<sub>0</sub><sup>1</sup> (x+2)(x − x<sup>2</sup>) dx = 5π/6.</p>`
-  },
-  {
-    exam: "Final Sınav Örneği 4",
-    no: 5,
-    question: `<p>f monoton artan ve türevlenebilir, f<sup>−1</sup> de türevlenebilir. f(0) = 0, f(2) = 15 ve ∫<sub>0</sub><sup>2</sup> f(x) dx = 9 ise ∫<sub>0</sub><sup>15</sup> f<sup>−1</sup>(x) dx kaçtır?</p>`,
-    solution: `<p>∫<sub>0</sub><sup>2</sup> f(x) dx + ∫<sub>0</sub><sup>15</sup> f<sup>−1</sup>(x) dx = 2·15 − 0·0 = 30.</p>
-      <p>İstenen integral 30 − 9 = 21.</p>`
   }
 ];

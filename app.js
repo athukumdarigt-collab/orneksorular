@@ -1,4 +1,4 @@
-const STORE_KEY = "orneksorular-v1";
+const STORE_KEY = "orneksorular-v2";
 
 const examLabel = document.getElementById("examLabel");
 const questionLabel = document.getElementById("questionLabel");
