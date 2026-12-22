@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Örnek Sorular</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="sheet">
+    <header class="top">
+      <div>
+        <p class="kicker" id="examLabel">Vize Sınav Örneği 1</p>
+        <h1 id="questionLabel">Soru 1</h1>
+      </div>
+      <p class="progress" id="progressLabel">1 / 72</p>
+    </header>
+
+    <section id="quizView">
+      <article class="question" id="questionBody"></article>
+
+      <label class="tick">
+        <input type="checkbox" id="correctTick">
+        <span>Bu soruyu doğru yaptım</span>
+      </label>
+
+      <div class="actions">
+        <button type="button" class="ghost" id="solutionBtn">Çözümü göster</button>
+        <div class="nav">
+          <button type="button" class="ghost" id="prevBtn">Önceki</button>
+          <button type="button" id="nextBtn">Sonraki</button>
+        </div>
+      </div>
+
+      <article class="solution hidden" id="solutionBody"></article>
+    </section>
+
+    <section id="resultView" class="hidden">
+      <h2>Sonuç</h2>
+      <p class="summary" id="summaryText"></p>
+      <p class="hint">İşaretlenen sorular doğru, boş bırakılanlar yanlış sayılır.</p>
+      <div class="actions">
+        <button type="button" class="ghost" id="reviewBtn">Sorulara dön</button>
+        <button type="button" id="restartBtn">Baştan başla</button>
+      </div>
+      <ol class="review" id="reviewList"></ol>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
